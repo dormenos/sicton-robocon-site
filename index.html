@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SICTON Robocon Team — Танилцуулга</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">R</div>
+        <span>SICTON Robocon</span>
+      </div>
+      <a class="hamb" href="#" id="hamb">☰ Цэс</a>
+      <nav>
+        <ul>
+          <li><a href="#about">Танилцуулга</a></li>
+          <li><a href="#rules">ABU Robocon</a></li>
+          <li><a href="#robots">Роботууд</a></li>
+          <li><a href="#timeline">Хөтөлбөр</a></li>
+          <li><a href="#gallery">Галерей</a></li>
+          <li><a href="#sponsors">Дэмжигчид</a></li>
+          <li><a href="#contact" class="btn">Холбоо барих</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker"><span class="dot"></span>Robocon бол инженерчлэлийн баяр</div>
+        <h1>Бид тоглоом биш, систем бүтээдэг. <br>Хамтдаа Монгол инженерүүдийн ирээдүйг кодлоё.</h1>
+        <p>SICTON Robocon баг нь механик, электроник, програм хангамжийг нэгтгэсэн бүтээлч робот системүүдийг зохион бүтээж, олон улсын ABU Robocon–д оролцох зорилготой.</p>
+        <a href="#about" class="btn">Багийн тухай</a>
+        <div class="statgrid">
+          <div class="stat"><b>20+ </b><div>Гишүүд</div></div>
+          <div class="stat"><b>8 сар</b><div>Бэлтгэлийн цикл</div></div>
+          <div class="stat"><b>2 робот</b><div>Автоном + Гарын</div></div>
+        </div>
+      </div>
+      <div class="imgwrap">
+        <img src="https://images.unsplash.com/photo-1581093588401-16ec9f6a5c1a?q=80&w=1600&auto=format&fit=crop" alt="robotics-hero">
+      </div>
+    </div>
+  </section>
+
+  <!-- About + Rules -->
+  <section id="about">
+    <div class="container grid-2">
+      <div class="panel">
+        <h2>Танилцуулга</h2>
+        <p class="lead">Бидний багт механик зохион бүтээгч, схем дизайнч, суурь программист, алгоритм хөгжүүлэгч, UI/UX дизайнер хүртэл цогцолж — нэг зорилгод нэгддэг.</p>
+        <ul>
+          <li>Механик: CAD (Fusion 360), 3D хэвлэл, CNC</li>
+          <li>Электроник: STM32, ESP32, мотор драйвер, мэдрүүр</li>
+          <li>Програм: C/C++, Python, ROS2, OpenCV/YOLO</li>
+          <li>Сорил: Unit test, HIL, талбайн туршилт</li>
+        </ul>
+      </div>
+      <div id="rules" class="panel">
+        <h2>ABU Robocon юу вэ?</h2>
+        <p>ABU Robocon нь Ази–Номхон далайн орны инженер оюутнууд робот бүтээж, тухайн жилийн дүрмээр тэмцдэг тэмцээн. Жил бүрийн даалгавар өөр сэдэвтэй байдаг.</p>
+        <ol>
+          <li>Тухайн жилийн дүрэм, онооны системийг судална</li>
+          <li>Стратеги сонголт: хурд, нарийвчлал, найдвартай байдал</li>
+          <li>Роботын архитектур: механик + электроник + софт</li>
+          <li>Талбайн дасгал, параметр тюнинг, лог шинжилгээ</li>
+        </ol>
+        <p class="lead">Манай зорилго: <b>Fast, Robust, Repeatable</b>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Robots -->
+  <section id="robots">
+    <div class="container">
+      <h2>Роботууд</h2>
+      <p class="lead">Автоном & Гарын роботуудын богино танилцуулга.</p>
+      <div class="cards">
+        <div class="card">
+          <span class="badge">Autonomous</span>
+          <h3>Orion A1</h3>
+          <p>STM32F407 + Jetson Orin Nano, ROS2 Humble, дифференциал жолоодлого, YOLOv8 дүр танилт, киллер фичер — 100ms доорх pipeline.</p>
+          <ul>
+            <li>Drive: Omni/Дифференциал (модульчлагдсан)</li>
+            <li>Perception: RGB-D + IMU + одометр</li>
+            <li>Control: PID + LQR тюнинг</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge" style="background:var(--acc2)">Manual</span>
+          <h3>Atlas M2</h3>
+          <p>ESP32 + PS5 controller (BLE), VNH5019 драйвер, хурд/эргэлтийн хаалттай цикл; хурдан, хүчтэй, эвдэрдгийг засахад хялбар.</p>
+          <ul>
+            <li>Torque: 24V BLDC + planetary gearbox</li>
+            <li>Safety: E-stop, current limit</li>
+            <li>Swap: 3 минутын модуль солих</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">Tools</span>
+          <h3>Dev Stack</h3>
+          <p>Firmware CI, лог цуглуулалт, параметрийн сервер, симуляц (Gazebo) — хөгжүүлэлтийг хурдлуулна.</p>
+          <ul>
+            <li>Build: CMake + PlatformIO</li>
+            <li>Data: CSV/ROS bag → Jupyter</li>
+            <li>Viz: Telemetry dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <div class="container">
+      <h2>Бэлтгэлийн төлөвлөгөө</h2>
+      <div class="panel timeline">
+        <div class="tl-item"><b>IX–X сар:</b> Дүрэм судлах, системийн загвар, BOM батлах</div>
+        <div class="tl-item"><b>XI–I сар:</b> Механик үйлдвэрлэл, электроник угсралт</div>
+        <div class="tl-item"><b>II–III сар:</b> Firmware/Алгоритм, талбайн тохиргоо</div>
+        <div class="tl-item"><b>IV сар:</b> Туршилт, найдвартай байдлын тест, лог анализ</div>
+        <div class="tl-item"><b>V сар:</b> Үндэсний шалгаруулалт</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <h2>Галерей</h2>
+      <p class="lead">Туршилт, прототип, талбайн мөчүүд.</p>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1555618568-985cca86be2d?q=80&w=1200&auto=format&fit=crop" alt="gallery-1" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1200&auto=format&fit=crop" alt="gallery-2" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1543946207-39bd91e70ca7?q=80&w=1200&auto=format&fit=crop" alt="gallery-3" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1549921296-3b4a3d3a5f2b?q=80&w=1200&auto=format&fit=crop" alt="gallery-4" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1581091876400-16e6a3800c89?q=80&w=1200&auto=format&fit=crop" alt="gallery-5" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1581091877025-4d4cfa3e5f39?q=80&w=1200&auto=format&fit=crop" alt="gallery-6" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop" alt="gallery-7" onclick="openLightbox(this.src)">
+        <img src="https://images.unsplash.com/photo-1543946207-0e6a7e4b0b1b?q=80&w=1200&auto=format&fit=crop" alt="gallery-8" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <img id="lightboxImg" alt="lightbox">
+    </div>
+  </section>
+
+  <!-- Sponsors -->
+  <section id="sponsors">
+    <div class="container">
+      <h2>Дэмжигч байгууллагууд</h2>
+      <div class="spons">
+        <div class="logo">MUST SICT</div>
+        <div class="logo">Pololu</div>
+        <div class="logo">NVIDIA</div>
+        <div class="logo">STMicro</div>
+        <div class="logo">Espressif</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container grid-2">
+      <div>
+        <h2>Холбоо барих</h2>
+        <p class="lead">Хамтын ажиллагаа, ивээн тэтгэгч санал, багт элсэх хүсэлт илгээнэ үү.</p>
+        <form onsubmit="event.preventDefault(); alert('Мессеж илгээгдлээ. (Demo)')">
+          <input required placeholder="Нэр">
+          <input required type="email" placeholder="Имэйл">
+          <textarea rows="5" placeholder="Таны мессеж"></textarea>
+          <button class="btn" type="submit">Илгээх</button>
+        </form>
+      </div>
+      <div class="panel">
+        <b>Байршил:</b> ШУТИС, МХТС — SICTON лаборатори<br>
+        <b>И-мэйл:</b> robocon@sicton.mn<br>
+        <b>Соц.сүлжээ:</b> Facebook · Instagram · GitHub
+        <hr style="border-color:rgba(255,255,255,.06)">
+        <p class="lead">Бид дизайн баримт бичиг, кодын сан, лог датаа нээлттэй байдлаар хуваалцахыг зорьдог.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="y"></span> SICTON Robocon — Бүгдийн хүчээр боломжгүйг бүтээнэ.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
